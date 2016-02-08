@@ -14,6 +14,7 @@ Cucumber is a software tool that computer programmers use for testing other soft
 How to build your first scenario?
 Under folder "features" you will find some_name.feature files, where all scenario should be store.
 You can create new feature files according to your feature, functionality or area you going to test and store all your scenarios inside. All feature files should be written in Gerkin language, which is quit look like plain English, but has some reserved keyword and simple structure (look at examples).
+
 Example:
 Scenario: Add new post as a logged in user 
      Given a "POST" request is made to "/login" 
