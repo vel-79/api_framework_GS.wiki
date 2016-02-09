@@ -32,18 +32,18 @@ Example:
 
 Reading the scenario you can understand what each step actually does, it is pretty obvious because it's self explain. If you see step like:
      Given a "POST" request is made to "/login"
-- it's means this step will make POST(PUT, DELETE, GET) request to "http://mycool.site/login", where "http://mycool.site" is base url, already hidden in config file, and "/login" is endpoint. And after that you will probably want to provide some parameters for this API call, which is next step stand for:
+* it's means this step will make POST(PUT, DELETE, GET) request to "http://mycool.site/login", where "http://mycool.site" is base url, already hidden in config file, and "/login" is endpoint. And after that you will probably want to provide some parameters for this API call, which is next step stand for:
      When these parameters are supplied in URL:
       | email    | vitalii@hotmail.com |
       | password | secret             |
-- step above accept two different arguments, you can supplied parameters in URL or BODY. Then you expect the api call should succeed/fail:
+* step above accept two different arguments, you can supplied parameters in URL or BODY. Then you expect the api call should succeed/fail:
     Then the api call should succeed
-- if requests was succeed it means now you authorized and can do whatever the app allow you as a logged in user, for example  make some posts, to "/posts" endpoint through POST method:
+* if requests was succeed it means now you authorized and can do whatever the app allow you as a logged in user, for example  make some posts, to "/posts" endpoint through POST method:
     Given a "POST" request is made to "/posts"
     When these parameters are supplied in body:
       | {"content": "I keep running people over and I’m not famous enough to get away with it."} |
     Then the api call should succeed
-- after that server will generete some post id, which you can store in varaible and use for assertions:
+* after that server will generete some post id, which you can store in varaible and use for assertions:
     And value of "id" is saved in a global variable
     And these response keys should have value:
       | content | I keep running people over and I’m not famous enough to get away with it. |
@@ -62,11 +62,11 @@ Easily combine this steps with different parameters you can create your own scen
 3. Then the api call should succeed/fail
 
 4. And value of "id" is saved in a global variable
-# parse url, and save any id from url to global variable
+* parse url, and save any id from url to global variable
 
 5. And these response keys should have value:
       | content | I keep running people over and I’m not famous enough to get away with it. |
-# automatically will convert table in a hash, iterate and look if respond body has this key:value pairs, you provide in the table.
+* automatically will convert table in a hash, iterate and look if respond body has this key:value pairs, you provide in the table.
 
  All this steps allows you to start writing tests, and once you will feel like you wanna some extra steps for your API testing, it will be easy to add it.
 
