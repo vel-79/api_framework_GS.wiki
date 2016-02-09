@@ -1,6 +1,6 @@
-Welcome to the Cucumber api_framework_GS wiki!
+'''Welcome to the Cucumber api_framework_GS wiki!'''
 
-What framework stand for? 
+'''What framework stand for?''' 
 * sending request and viewing responds;
 * parse responds and match it with expected results;
 * colect and manage your scenarios;
