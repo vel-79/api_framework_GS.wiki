@@ -48,6 +48,25 @@ Reading the scenario you can understand what each step actually does, it is pret
     And these response keys should have value:
       | content | I keep running people over and I’m not famous enough to get away with it. |
 
-Easily combine this steps with different parameters you can create your own scenarios and start build your own testing suits. In this moment there are only 5 simplest steps in the framework, which allows you to start writing tests, but once you will feel like you wanna some extra steps for your API testing, it will be easy to add it.
+Easily combine this steps with different parameters you can create your own scenarios and start build your own testing suits. In this moment there are only 5 simplest steps in the framework:
+1. Given a '''"POST/PUT/DELETE/GET"''' request is made to '''"/endpoint"'''
+ 
+2. When these parameters are supplied in URL/BODY:
+      | email    | vitalii@hotmail.com |
+      | password | secret             |
+# automatically will convert table in a url format, in case you supplied params in URL
+# automatically will convert table in a JSON format, in case you supplied params in BODY
+# => {"email":"vitalii@hotmail.com", "password":"secret"}
+
+3. Then the api call should succeed/fail
+
+4. And value of "id" is saved in a global variable
+# parse url, and save any id from url to global variable
+
+5. And these response keys should have value:
+      | content | I keep running people over and I’m not famous enough to get away with it. |
+# automatically will convert table in a hash, iterate and look if respond body has this key:value pairs, you provide in the table.
+
+ All this steps allows you to start writing tests, and once you will feel like you wanna some extra steps for your API testing, it will be easy to add it.
 
 P.S: all supporting code store in common_steps.rb and env.rb files, you can look at it and maybe understand more about framework.
