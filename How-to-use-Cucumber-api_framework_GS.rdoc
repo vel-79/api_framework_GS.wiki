@@ -16,7 +16,7 @@ Under folder "features" you will find some_name.feature files, where all scenari
 You can create new feature files according to your feature, functionality or area you going to test and store all your scenarios inside. All feature files should be written in Gerkin language, which is quit look like plain English, but has some reserved keyword and simple structure (look at examples).
 
 Example:
- Scenario: Add post as a logged in user
+ ((*Scenario:*)) Add post as a logged in user
      Given a "POST" request is made to "/login" 
      When these parameters are supplied in URL:
       | email    | vitalii@hotmail.com |
