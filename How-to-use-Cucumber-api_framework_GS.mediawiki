@@ -49,7 +49,7 @@ Reading the scenario you can understand what each step actually does, it is pret
       | content | I keep running people over and I’m not famous enough to get away with it. |
 
 Easily combine this steps with different parameters you can create your own scenarios and start build your own testing suits. In this moment there are only 5 simplest steps in the framework:
-1. Given a '''"POST/PUT/DELETE/GET"''' request is made to '''"/endpoint"'''
+1. Given a '"POST/PUT/DELETE/GET"' request is made to '''"/endpoint"'''
  
 2. When these parameters are supplied in URL/BODY:
       | email    | vitalii@hotmail.com |
