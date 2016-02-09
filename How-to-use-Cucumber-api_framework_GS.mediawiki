@@ -70,4 +70,6 @@ Easily combine this steps with different parameters you can create your own scen
 
  All this steps allows you to start writing tests, and once you will feel like you wanna some extra steps for your API testing, it will be easy to add it.
 
+I left a lot of tests examples they all comment out, inside of feature files which you may use like a guidance.
+
 P.S: all supporting code store in common_steps.rb and env.rb files, you can look at it and maybe understand more about framework.
